@@ -381,3 +381,6 @@ openapi diff openapi.yaml openapi-last-release.yaml \
   --state > breaking-changes.txt
 ```
 Fail PR if breaking changes are unapproved.
+
+
+Built with passion and caffeine.
